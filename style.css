@@ -1,0 +1,29 @@
+.header{
+    background-color: rgba(58, 58, 223, 0.74);
+    text-align: center;
+}
+h1{
+    color:rgb(38, 213, 167);
+}
+hr{
+    background-color:rgb(38, 213, 167);;
+    height:10px;
+}
+table{
+    width:100%;
+    border:none;
+}
+th{
+    text-align:center;
+    background-color: rgb(10, 233, 148);
+    color: white;
+    padding: 1%;
+}
+td{
+    text-align: center;
+    padding: 1%;
+}
+.data{
+    background-color: rgba(233, 227, 227, 0.401);
+
+}

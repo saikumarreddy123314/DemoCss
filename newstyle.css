@@ -1,0 +1,19 @@
+.fl{
+    width: 300px;
+    border: 1px solid  black;
+    height: 500px; 
+    border-top-left-radius:3%;
+    border-top-right-radius:3%;
+    overflow:hidden;
+    
+}
+.image{
+    width: 300px;
+    height: 250px;
+}
+.btn{
+    background-color: black;
+    color:white;
+    padding: 5px;
+    border-radius: 10%;
+}
